@@ -102,3 +102,5 @@ console.log('PASS: independent name reminders, resets, two/three-picture stories
 `,context);
 
 vm.runInContext(`const giraffe=CARDS.filter(c=>c.id==='33fa09cdf74aef74');check(giraffe.length===1&&giraffe[0].group===3,'giraffe only in clusters');check(CARDS.filter(c=>c.group===3).length===32,'cluster count');check(unique(CARDS).length===82,'unique total unchanged');`,context);
+
+vm.runInContext(`const horn=CARDS.find(c=>ANSWERS[c.id]==='Рогонь');check(NUMBER_FORMS[horn.id][1]==='рогни'&&NUMBER_FORMS[horn.id][2]==='рогней','horn plural forms');check(PHRASES[horn.id][4]==='рогней','horn phrase plural');`,context);
