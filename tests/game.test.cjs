@@ -94,3 +94,9 @@ console.log('PASS: illustrated task entry, category navigation, two-image rounds
 `,context);
 
 vm.runInContext(`setExercise('number');for(let mode=0;mode<5;mode++){start(mode);for(let n=0;n<deck.length;n++){const src=deck[position].src;check($('oneImage').src===src&&$('noneImage').src===src,'one and disappearing image match card');for(let i=0;i<6;i++)check($('manyImage'+i).src===src,'six identical images match card');revealNumber('none');if(n<deck.length-1)next()}}console.log('PASS: quantity images match every card in all categories, and disappearance replay runs.');`,context);
+vm.runInContext(`
+setExercise('phrase');start(0);check(!$('characterNamePanel').hidden&&$('characterName').hidden,'phrase name initially hidden');$('characterNameButton').onclick();check(!$('characterName').hidden&&$('characterName').textContent===ANSWERS[deck[position].id],'phrase name reveal');check($('phraseResult').hidden,'name does not reveal phrase');next();check($('characterName').hidden,'next resets name');$('characterNameButton').onclick();$('shuffle').onclick();check($('characterName').hidden,'shuffle resets name');
+setExercise('story');setStorySize(3);start(4);for(let i=0;i<3;i++)check($('storyName'+i).hidden,'story names initially hidden');$('storyNameButton1').onclick();check(!$('storyName1').hidden&&$('storyName0').hidden&&$('storyName2').hidden,'independent story names');nextStory();for(let i=0;i<3;i++)check($('storyName'+i).hidden,'new story resets names');setStorySize(2);$('storyNameButton0').onclick();check(!$('storyName0').hidden&&$('storyName1').hidden&&$('storyFigure2').hidden,'two-picture story name');
+setExercise('guess');start(3);const carrot=CARDS.find(c=>ANSWERS[c.id]==='Морковкаток');check(HINTS[carrot.id][0]==='Морковка','carrot hint');check($('characterNamePanel').hidden,'guess unchanged');
+console.log('PASS: independent name reminders, resets, two/three-picture stories, phrase answer stays hidden, carrot hint.');
+`,context);
