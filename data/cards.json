@@ -1,0 +1,2415 @@
+{
+  "sections": [
+    {
+      "name": "Р в начале",
+      "cards": [
+        {
+          "id": "2e8d8e8080b425c3",
+          "source": "image1.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 2,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рыба",
+            "Батон"
+          ],
+          "answer": "Рыбатон"
+        },
+        {
+          "id": "ce0639099b98ad7d",
+          "source": "image2.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 1
+            },
+            {
+              "slide": 4,
+              "picture": 1
+            },
+            {
+              "slide": 5,
+              "picture": 1
+            },
+            {
+              "slide": 6,
+              "picture": 1
+            },
+            {
+              "slide": 7,
+              "picture": 1
+            },
+            {
+              "slide": 8,
+              "picture": 1
+            },
+            {
+              "slide": 9,
+              "picture": 1
+            },
+            {
+              "slide": 10,
+              "picture": 1
+            },
+            {
+              "slide": 11,
+              "picture": 1
+            },
+            {
+              "slide": 12,
+              "picture": 1
+            },
+            {
+              "slide": 13,
+              "picture": 1
+            },
+            {
+              "slide": 14,
+              "picture": 1
+            },
+            {
+              "slide": 15,
+              "picture": 1
+            },
+            {
+              "slide": 16,
+              "picture": 1
+            },
+            {
+              "slide": 18,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ранец",
+            "Цапля"
+          ],
+          "answer": "Ранецапля"
+        },
+        {
+          "id": "cd975aec88d8dd00",
+          "source": "image3.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 2
+            },
+            {
+              "slide": 4,
+              "picture": 2
+            },
+            {
+              "slide": 5,
+              "picture": 2
+            },
+            {
+              "slide": 6,
+              "picture": 2
+            },
+            {
+              "slide": 7,
+              "picture": 2
+            },
+            {
+              "slide": 8,
+              "picture": 2
+            },
+            {
+              "slide": 9,
+              "picture": 2
+            },
+            {
+              "slide": 10,
+              "picture": 2
+            },
+            {
+              "slide": 11,
+              "picture": 2
+            },
+            {
+              "slide": 12,
+              "picture": 2
+            },
+            {
+              "slide": 13,
+              "picture": 2
+            },
+            {
+              "slide": 14,
+              "picture": 2
+            },
+            {
+              "slide": 15,
+              "picture": 2
+            },
+            {
+              "slide": 16,
+              "picture": 2
+            },
+            {
+              "slide": 17,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Раковина",
+            "Наушники"
+          ],
+          "answer": "Раковинаушники"
+        },
+        {
+          "id": "ff3cdab98583afa8",
+          "source": "image5.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 4
+            },
+            {
+              "slide": 4,
+              "picture": 4
+            },
+            {
+              "slide": 5,
+              "picture": 4
+            },
+            {
+              "slide": 6,
+              "picture": 4
+            },
+            {
+              "slide": 7,
+              "picture": 4
+            },
+            {
+              "slide": 8,
+              "picture": 4
+            },
+            {
+              "slide": 9,
+              "picture": 4
+            },
+            {
+              "slide": 10,
+              "picture": 4
+            },
+            {
+              "slide": 11,
+              "picture": 4
+            },
+            {
+              "slide": 12,
+              "picture": 4
+            },
+            {
+              "slide": 13,
+              "picture": 4
+            },
+            {
+              "slide": 14,
+              "picture": 4
+            },
+            {
+              "slide": 15,
+              "picture": 4
+            },
+            {
+              "slide": 16,
+              "picture": 4
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рубашка",
+            "Шкатулка"
+          ],
+          "answer": "Рубашкатулка"
+        },
+        {
+          "id": "81f3219ffe551aba",
+          "source": "image6.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 5
+            },
+            {
+              "slide": 4,
+              "picture": 5
+            },
+            {
+              "slide": 5,
+              "picture": 5
+            },
+            {
+              "slide": 6,
+              "picture": 5
+            },
+            {
+              "slide": 7,
+              "picture": 5
+            },
+            {
+              "slide": 8,
+              "picture": 5
+            },
+            {
+              "slide": 9,
+              "picture": 5
+            },
+            {
+              "slide": 10,
+              "picture": 5
+            },
+            {
+              "slide": 11,
+              "picture": 5
+            },
+            {
+              "slide": 12,
+              "picture": 5
+            },
+            {
+              "slide": 13,
+              "picture": 5
+            },
+            {
+              "slide": 14,
+              "picture": 5
+            },
+            {
+              "slide": 15,
+              "picture": 5
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Розетка",
+            "Качели"
+          ],
+          "answer": "Розеткачели"
+        },
+        {
+          "id": "667c2a50080f1b4f",
+          "source": "image7.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 6
+            },
+            {
+              "slide": 4,
+              "picture": 6
+            },
+            {
+              "slide": 5,
+              "picture": 6
+            },
+            {
+              "slide": 6,
+              "picture": 6
+            },
+            {
+              "slide": 7,
+              "picture": 6
+            },
+            {
+              "slide": 8,
+              "picture": 6
+            },
+            {
+              "slide": 9,
+              "picture": 6
+            },
+            {
+              "slide": 10,
+              "picture": 6
+            },
+            {
+              "slide": 11,
+              "picture": 6
+            },
+            {
+              "slide": 12,
+              "picture": 6
+            },
+            {
+              "slide": 13,
+              "picture": 6
+            },
+            {
+              "slide": 14,
+              "picture": 6
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ракетка",
+            "Кабан"
+          ],
+          "answer": "Ракеткабан"
+        },
+        {
+          "id": "c2261721f617cecc",
+          "source": "image8.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 7
+            },
+            {
+              "slide": 4,
+              "picture": 7
+            },
+            {
+              "slide": 5,
+              "picture": 7
+            },
+            {
+              "slide": 6,
+              "picture": 7
+            },
+            {
+              "slide": 7,
+              "picture": 7
+            },
+            {
+              "slide": 8,
+              "picture": 7
+            },
+            {
+              "slide": 9,
+              "picture": 7
+            },
+            {
+              "slide": 10,
+              "picture": 7
+            },
+            {
+              "slide": 11,
+              "picture": 7
+            },
+            {
+              "slide": 12,
+              "picture": 7
+            },
+            {
+              "slide": 13,
+              "picture": 7
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рог",
+            "Огонь"
+          ],
+          "answer": "Рогонь"
+        },
+        {
+          "id": "4e73809868452934",
+          "source": "image9.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 8
+            },
+            {
+              "slide": 4,
+              "picture": 8
+            },
+            {
+              "slide": 5,
+              "picture": 8
+            },
+            {
+              "slide": 6,
+              "picture": 8
+            },
+            {
+              "slide": 7,
+              "picture": 8
+            },
+            {
+              "slide": 8,
+              "picture": 8
+            },
+            {
+              "slide": 9,
+              "picture": 8
+            },
+            {
+              "slide": 10,
+              "picture": 8
+            },
+            {
+              "slide": 11,
+              "picture": 8
+            },
+            {
+              "slide": 12,
+              "picture": 8
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рыбак",
+            "Баклажан"
+          ],
+          "answer": "Рыбаклажан"
+        },
+        {
+          "id": "ddead0f7acea1599",
+          "source": "image10.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 9
+            },
+            {
+              "slide": 4,
+              "picture": 9
+            },
+            {
+              "slide": 5,
+              "picture": 9
+            },
+            {
+              "slide": 6,
+              "picture": 9
+            },
+            {
+              "slide": 7,
+              "picture": 9
+            },
+            {
+              "slide": 8,
+              "picture": 9
+            },
+            {
+              "slide": 9,
+              "picture": 9
+            },
+            {
+              "slide": 10,
+              "picture": 9
+            },
+            {
+              "slide": 11,
+              "picture": 9
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рулет",
+            "Тюлень"
+          ],
+          "answer": "Рулетюлень"
+        },
+        {
+          "id": "ed972bcd930de3d8",
+          "source": "image11.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 10
+            },
+            {
+              "slide": 4,
+              "picture": 10
+            },
+            {
+              "slide": 5,
+              "picture": 10
+            },
+            {
+              "slide": 6,
+              "picture": 10
+            },
+            {
+              "slide": 7,
+              "picture": 10
+            },
+            {
+              "slide": 8,
+              "picture": 10
+            },
+            {
+              "slide": 9,
+              "picture": 10
+            },
+            {
+              "slide": 10,
+              "picture": 10
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рамка",
+            "Кактус"
+          ],
+          "answer": "Рамкактус"
+        },
+        {
+          "id": "42d17215c8746f44",
+          "source": "image14.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 13
+            },
+            {
+              "slide": 4,
+              "picture": 13
+            },
+            {
+              "slide": 5,
+              "picture": 13
+            },
+            {
+              "slide": 6,
+              "picture": 13
+            },
+            {
+              "slide": 7,
+              "picture": 13
+            },
+            {
+              "slide": 8,
+              "picture": 13
+            },
+            {
+              "slide": 9,
+              "picture": 13
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Роза",
+            "Замок"
+          ],
+          "answer": "Розамок"
+        },
+        {
+          "id": "7511d7882aa3f708",
+          "source": "image15.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 14
+            },
+            {
+              "slide": 4,
+              "picture": 14
+            },
+            {
+              "slide": 5,
+              "picture": 14
+            },
+            {
+              "slide": 6,
+              "picture": 14
+            },
+            {
+              "slide": 7,
+              "picture": 14
+            },
+            {
+              "slide": 8,
+              "picture": 14
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ракушка",
+            "Шкаф"
+          ],
+          "answer": "Ракушкаф"
+        },
+        {
+          "id": "b92dcd22e88a9fae",
+          "source": "image16.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 15
+            },
+            {
+              "slide": 4,
+              "picture": 15
+            },
+            {
+              "slide": 5,
+              "picture": 15
+            },
+            {
+              "slide": 6,
+              "picture": 15
+            },
+            {
+              "slide": 7,
+              "picture": 15
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Робот",
+            "Ботинки"
+          ],
+          "answer": "Роботинки"
+        },
+        {
+          "id": "0e6fd198012756b8",
+          "source": "image18.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 17
+            },
+            {
+              "slide": 4,
+              "picture": 17
+            },
+            {
+              "slide": 5,
+              "picture": 17
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рубанок",
+            "Окунь"
+          ],
+          "answer": "Рубанокунь"
+        },
+        {
+          "id": "dd49aa1345f367d1",
+          "source": "image19.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 18
+            },
+            {
+              "slide": 4,
+              "picture": 18
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Руль",
+            "Львица"
+          ],
+          "answer": "Рульвица"
+        },
+        {
+          "id": "a121154e3feef352",
+          "source": "image21.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 19,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ромашка",
+            "Шкаф"
+          ],
+          "answer": "Ромашкаф"
+        },
+        {
+          "id": "fdac17d053cba717",
+          "source": "image22.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 20,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рак",
+            "Кактус"
+          ],
+          "answer": "Ракактус"
+        }
+      ]
+    },
+    {
+      "name": "Р в середине",
+      "cards": [
+        {
+          "id": "6f59da9011f22759",
+          "source": "image24.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 23,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Самовар",
+            "Рак"
+          ],
+          "answer": "Самоварак"
+        },
+        {
+          "id": "bf87a6844ed0fdb6",
+          "source": "image25.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 24,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Гитара",
+            "Ракушка"
+          ],
+          "answer": "Гитаракушка"
+        },
+        {
+          "id": "556f69f172480982",
+          "source": "image26.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 25,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Носорог",
+            "Рогалик"
+          ],
+          "answer": "Носорогалик"
+        },
+        {
+          "id": "b9394abd18dbf9af",
+          "source": "image27.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 26,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Комар",
+            "Радио"
+          ],
+          "answer": "Комарадио"
+        },
+        {
+          "id": "82910858dafa8d2c",
+          "source": "image28.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 27,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кукуруза",
+            "Заяц"
+          ],
+          "answer": "Кукурузаяц"
+        },
+        {
+          "id": "e56f1165d96fbb51",
+          "source": "image29.png",
+          "crop": {
+            "b": "20000"
+          },
+          "occurrences": [
+            {
+              "slide": 28,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1003,
+          "hints": [
+            "Помидор",
+            "Робот"
+          ],
+          "answer": "Помидоробот"
+        },
+        {
+          "id": "33fa09cdf74aef74",
+          "source": "image30.png",
+          "crop": {
+            "b": "15926"
+          },
+          "occurrences": [
+            {
+              "slide": 29,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1054,
+          "hints": [
+            "Жираф",
+            "Фара"
+          ],
+          "answer": "Жирафара"
+        },
+        {
+          "id": "e052ddeefdcec966",
+          "source": "image31.png",
+          "crop": {
+            "b": "19595"
+          },
+          "occurrences": [
+            {
+              "slide": 30,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1008,
+          "hints": [
+            "Барабан",
+            "Банан"
+          ],
+          "answer": "Барабанан"
+        },
+        {
+          "id": "b6c9b3a8be5a36c2",
+          "source": "image32.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 31,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кенгуру",
+            "Ручка"
+          ],
+          "answer": "Кенгуручка"
+        },
+        {
+          "id": "8a078015dee29d50",
+          "source": "image33.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 32,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Тапир",
+            "Пирог"
+          ],
+          "answer": "Тапирог"
+        },
+        {
+          "id": "9271cd0acb029079",
+          "source": "image34.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 33,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Пирамида",
+            "Дача"
+          ],
+          "answer": "Пирамидача"
+        },
+        {
+          "id": "3e1c0e1f59386456",
+          "source": "image35.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 34,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Зонт",
+            "Таракан"
+          ],
+          "answer": "Зонтаракан"
+        },
+        {
+          "id": "261ac297840fd3da",
+          "source": "image36.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 35,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Корона",
+            "Насос"
+          ],
+          "answer": "Корононасос"
+        },
+        {
+          "id": "1283b97d23bc1756",
+          "source": "image37.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 36,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Корова",
+            "Вагон"
+          ],
+          "answer": "Коровагон"
+        },
+        {
+          "id": "29b7bb2e9b8e4b86",
+          "source": "image38.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 37,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Жираф",
+            "Афиша"
+          ],
+          "answer": "Жирафиша"
+        },
+        {
+          "id": "6bc10545a388a183",
+          "source": "image39.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 38,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ёж",
+            "Журавль"
+          ],
+          "answer": "Ёжуравль"
+        },
+        {
+          "id": "bdb63bf45c9b852d",
+          "source": "image40.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 39,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Пират",
+            "Тыква"
+          ],
+          "answer": "Пиратыква"
+        },
+        {
+          "id": "0ba4c16d2a907b4a",
+          "source": "image41.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 40,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Баран",
+            "Носки"
+          ],
+          "answer": "Бараноски"
+        }
+      ]
+    },
+    {
+      "name": "Р в конце",
+      "cards": [
+        {
+          "id": "a99151b2eaf64431",
+          "source": "image42.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 42,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Бегемот",
+            "Мотор"
+          ],
+          "answer": "Бегемотор"
+        },
+        {
+          "id": "962ef1dcdcd48dfd",
+          "source": "image43.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 1
+            },
+            {
+              "slide": 44,
+              "picture": 1
+            },
+            {
+              "slide": 45,
+              "picture": 1
+            },
+            {
+              "slide": 46,
+              "picture": 1
+            },
+            {
+              "slide": 47,
+              "picture": 1
+            },
+            {
+              "slide": 48,
+              "picture": 1
+            },
+            {
+              "slide": 49,
+              "picture": 1
+            },
+            {
+              "slide": 50,
+              "picture": 1
+            },
+            {
+              "slide": 51,
+              "picture": 1
+            },
+            {
+              "slide": 52,
+              "picture": 1
+            },
+            {
+              "slide": 53,
+              "picture": 1
+            },
+            {
+              "slide": 54,
+              "picture": 1
+            },
+            {
+              "slide": 55,
+              "picture": 1
+            },
+            {
+              "slide": 56,
+              "picture": 1
+            },
+            {
+              "slide": 57,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Жук",
+            "Ковёр"
+          ],
+          "answer": "Жуковёр"
+        },
+        {
+          "id": "20ea83df0d16af9a",
+          "source": "image44.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 2
+            },
+            {
+              "slide": 44,
+              "picture": 2
+            },
+            {
+              "slide": 45,
+              "picture": 2
+            },
+            {
+              "slide": 46,
+              "picture": 2
+            },
+            {
+              "slide": 47,
+              "picture": 2
+            },
+            {
+              "slide": 48,
+              "picture": 2
+            },
+            {
+              "slide": 49,
+              "picture": 2
+            },
+            {
+              "slide": 50,
+              "picture": 2
+            },
+            {
+              "slide": 51,
+              "picture": 2
+            },
+            {
+              "slide": 52,
+              "picture": 2
+            },
+            {
+              "slide": 53,
+              "picture": 2
+            },
+            {
+              "slide": 54,
+              "picture": 2
+            },
+            {
+              "slide": 55,
+              "picture": 2
+            },
+            {
+              "slide": 56,
+              "picture": 2
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Сундук",
+            "Кондитер"
+          ],
+          "answer": "Сундукондитер"
+        },
+        {
+          "id": "ea709f3cf82fea3a",
+          "source": "image45.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 3
+            },
+            {
+              "slide": 44,
+              "picture": 3
+            },
+            {
+              "slide": 45,
+              "picture": 3
+            },
+            {
+              "slide": 46,
+              "picture": 3
+            },
+            {
+              "slide": 47,
+              "picture": 3
+            },
+            {
+              "slide": 48,
+              "picture": 3
+            },
+            {
+              "slide": 49,
+              "picture": 3
+            },
+            {
+              "slide": 50,
+              "picture": 3
+            },
+            {
+              "slide": 51,
+              "picture": 3
+            },
+            {
+              "slide": 52,
+              "picture": 3
+            },
+            {
+              "slide": 53,
+              "picture": 3
+            },
+            {
+              "slide": 54,
+              "picture": 3
+            },
+            {
+              "slide": 55,
+              "picture": 3
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Банан",
+            "Ангар"
+          ],
+          "answer": "Банангар"
+        },
+        {
+          "id": "97dab5de05acaeda",
+          "source": "image47.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 5
+            },
+            {
+              "slide": 44,
+              "picture": 5
+            },
+            {
+              "slide": 45,
+              "picture": 5
+            },
+            {
+              "slide": 46,
+              "picture": 5
+            },
+            {
+              "slide": 47,
+              "picture": 5
+            },
+            {
+              "slide": 48,
+              "picture": 5
+            },
+            {
+              "slide": 49,
+              "picture": 5
+            },
+            {
+              "slide": 50,
+              "picture": 5
+            },
+            {
+              "slide": 51,
+              "picture": 5
+            },
+            {
+              "slide": 52,
+              "picture": 5
+            },
+            {
+              "slide": 53,
+              "picture": 5
+            },
+            {
+              "slide": 54,
+              "picture": 5
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ёж",
+            "Жонглёр"
+          ],
+          "answer": "Ёжонглёр"
+        },
+        {
+          "id": "3c724aee9d905f43",
+          "source": "image48.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 6
+            },
+            {
+              "slide": 44,
+              "picture": 6
+            },
+            {
+              "slide": 45,
+              "picture": 6
+            },
+            {
+              "slide": 46,
+              "picture": 6
+            },
+            {
+              "slide": 47,
+              "picture": 6
+            },
+            {
+              "slide": 48,
+              "picture": 6
+            },
+            {
+              "slide": 49,
+              "picture": 6
+            },
+            {
+              "slide": 50,
+              "picture": 6
+            },
+            {
+              "slide": 51,
+              "picture": 6
+            },
+            {
+              "slide": 52,
+              "picture": 6
+            },
+            {
+              "slide": 53,
+              "picture": 6
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Оса",
+            "Абажур"
+          ],
+          "answer": "Осабажур"
+        },
+        {
+          "id": "ff79e32f74a156b5",
+          "source": "image50.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 8
+            },
+            {
+              "slide": 44,
+              "picture": 8
+            },
+            {
+              "slide": 45,
+              "picture": 8
+            },
+            {
+              "slide": 46,
+              "picture": 8
+            },
+            {
+              "slide": 47,
+              "picture": 8
+            },
+            {
+              "slide": 48,
+              "picture": 8
+            },
+            {
+              "slide": 49,
+              "picture": 8
+            },
+            {
+              "slide": 50,
+              "picture": 8
+            },
+            {
+              "slide": 51,
+              "picture": 8
+            },
+            {
+              "slide": 52,
+              "picture": 8
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Сова",
+            "Актёр"
+          ],
+          "answer": "Совактёр"
+        },
+        {
+          "id": "5becc84ef5754844",
+          "source": "image52.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 10
+            },
+            {
+              "slide": 44,
+              "picture": 10
+            },
+            {
+              "slide": 45,
+              "picture": 10
+            },
+            {
+              "slide": 46,
+              "picture": 10
+            },
+            {
+              "slide": 47,
+              "picture": 10
+            },
+            {
+              "slide": 48,
+              "picture": 10
+            },
+            {
+              "slide": 49,
+              "picture": 10
+            },
+            {
+              "slide": 50,
+              "picture": 10
+            },
+            {
+              "slide": 51,
+              "picture": 10
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Тыква",
+            "Авиатор"
+          ],
+          "answer": "Тыквавиатор"
+        },
+        {
+          "id": "c6d17a595e34c33b",
+          "source": "image54.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 12
+            },
+            {
+              "slide": 44,
+              "picture": 12
+            },
+            {
+              "slide": 45,
+              "picture": 12
+            },
+            {
+              "slide": 46,
+              "picture": 12
+            },
+            {
+              "slide": 47,
+              "picture": 12
+            },
+            {
+              "slide": 48,
+              "picture": 12
+            },
+            {
+              "slide": 49,
+              "picture": 12
+            },
+            {
+              "slide": 50,
+              "picture": 12
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кот",
+            "Тостер"
+          ],
+          "answer": "Котостер"
+        },
+        {
+          "id": "1acc6457c39dd7ff",
+          "source": "image55.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 13
+            },
+            {
+              "slide": 44,
+              "picture": 13
+            },
+            {
+              "slide": 45,
+              "picture": 13
+            },
+            {
+              "slide": 46,
+              "picture": 13
+            },
+            {
+              "slide": 47,
+              "picture": 13
+            },
+            {
+              "slide": 48,
+              "picture": 13
+            },
+            {
+              "slide": 49,
+              "picture": 13
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Самокат",
+            "Катер"
+          ],
+          "answer": "Самокатер"
+        },
+        {
+          "id": "077208fc571a1ed5",
+          "source": "image56.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 14
+            },
+            {
+              "slide": 44,
+              "picture": 14
+            },
+            {
+              "slide": 45,
+              "picture": 14
+            },
+            {
+              "slide": 46,
+              "picture": 14
+            },
+            {
+              "slide": 47,
+              "picture": 14
+            },
+            {
+              "slide": 48,
+              "picture": 14
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Лиса",
+            "Сахар"
+          ],
+          "answer": "Лисахар"
+        },
+        {
+          "id": "d1e3a5a45e955a26",
+          "source": "image57.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 15
+            },
+            {
+              "slide": 44,
+              "picture": 15
+            },
+            {
+              "slide": 45,
+              "picture": 15
+            },
+            {
+              "slide": 46,
+              "picture": 15
+            },
+            {
+              "slide": 47,
+              "picture": 15
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Облако",
+            "Компьютер"
+          ],
+          "answer": "Облакомпьютер"
+        },
+        {
+          "id": "c8df49912e1319fa",
+          "source": "image58.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 16
+            },
+            {
+              "slide": 44,
+              "picture": 16
+            },
+            {
+              "slide": 45,
+              "picture": 16
+            },
+            {
+              "slide": 46,
+              "picture": 16
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Паук",
+            "Кулер"
+          ],
+          "answer": "Паукулер"
+        },
+        {
+          "id": "c561ebdb50c920e8",
+          "source": "image59.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 17
+            },
+            {
+              "slide": 44,
+              "picture": 17
+            },
+            {
+              "slide": 45,
+              "picture": 17
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Лимон",
+            "Монитор"
+          ],
+          "answer": "Лимонитор"
+        },
+        {
+          "id": "e5888cfe0c21ebea",
+          "source": "image61.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 19
+            },
+            {
+              "slide": 44,
+              "picture": 19
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Собака",
+            "Кассир"
+          ],
+          "answer": "Собакассир"
+        },
+        {
+          "id": "51f0412103bb2a82",
+          "source": "image62.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 43,
+              "picture": 20
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Посуда",
+            "Дайвер"
+          ],
+          "answer": "Посудайвер"
+        }
+      ]
+    },
+    {
+      "name": "Стечения и 2 Р в слове",
+      "cards": [
+        {
+          "id": "315a64976895be15",
+          "source": "image23.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 22,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ракета",
+            "Тапир"
+          ],
+          "answer": "Ракетапир"
+        },
+        {
+          "id": "4aff3f695d1b235c",
+          "source": "image63.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 59,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Дракон",
+            "Конфета"
+          ],
+          "answer": "Драконфета"
+        },
+        {
+          "id": "1f040c63c72810b4",
+          "source": "image49.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 60,
+              "picture": 7
+            },
+            {
+              "slide": 61,
+              "picture": 7
+            },
+            {
+              "slide": 68,
+              "picture": 7
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кот",
+            "Трактор"
+          ],
+          "answer": "Котрактор"
+        },
+        {
+          "id": "c23c78aeff8bc155",
+          "source": "image64.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 62,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кальмар",
+            "Мармелад"
+          ],
+          "answer": "Кальмармелад"
+        },
+        {
+          "id": "00f3565a1422c7a9",
+          "source": "image65.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 63,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Тигр",
+            "Груша"
+          ],
+          "answer": "Тигруша"
+        },
+        {
+          "id": "59d8cae81ecb72cf",
+          "source": "image66.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 64,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Крот",
+            "Тапки"
+          ],
+          "answer": "Кротапки"
+        },
+        {
+          "id": "2939ec0885a17ddf",
+          "source": "image67.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 65,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Морковь",
+            "Каток"
+          ],
+          "answer": "Морковкаток"
+        },
+        {
+          "id": "7fda79894ce2b2b3",
+          "source": "image68.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 66,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Маркер",
+            "Роза"
+          ],
+          "answer": "Маркероза"
+        },
+        {
+          "id": "ac5cb96eab9f22f8",
+          "source": "image69.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 67,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Виноград",
+            "Радуга"
+          ],
+          "answer": "Виноградуга"
+        },
+        {
+          "id": "5e5d9dd2da099146",
+          "source": "image60.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 68,
+              "picture": 18
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Пальма",
+            "Маркер"
+          ],
+          "answer": "Пальмаркер"
+        },
+        {
+          "id": "fd7ed8601b09e28d",
+          "source": "image70.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 69,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Грузовик",
+            "Кекс"
+          ],
+          "answer": "Грузокекс"
+        },
+        {
+          "id": "09649588fdbc2e52",
+          "source": "image71.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 70,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Крокодил",
+            "Дилижанс"
+          ],
+          "answer": "Крокодилижанс"
+        },
+        {
+          "id": "55ada7dfe33107bb",
+          "source": "image72.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 71,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Арфа",
+            "Факел"
+          ],
+          "answer": "Арфакел"
+        },
+        {
+          "id": "6af4b53d13273fe2",
+          "source": "image73.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 72,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кран",
+            "Ножницы"
+          ],
+          "answer": "Краножницы"
+        },
+        {
+          "id": "8e7497e5ec390c2c",
+          "source": "image74.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 73,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Груша",
+            "Шапка"
+          ],
+          "answer": "Грушапка"
+        },
+        {
+          "id": "5ce8fcb5e3b458f9",
+          "source": "image75.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 74,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Корзина",
+            "Нарцисс"
+          ],
+          "answer": "Корзинарцисс"
+        },
+        {
+          "id": "4f58e219e75fce48",
+          "source": "image76.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 75,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Трамвай",
+            "Йогурт"
+          ],
+          "answer": "Трамвайогурт"
+        },
+        {
+          "id": "193596c45d6d25a4",
+          "source": "image77.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 76,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Зебра",
+            "Браслет"
+          ],
+          "answer": "Зебраслет"
+        },
+        {
+          "id": "3a0990af09268bc9",
+          "source": "image78.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 77,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Труба",
+            "Бабочка"
+          ],
+          "answer": "Трубабочка"
+        },
+        {
+          "id": "50045ca8afa4d29b",
+          "source": "image79.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 78,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Фартук",
+            "Карусель"
+          ],
+          "answer": "Фартукарусель"
+        },
+        {
+          "id": "a130aaeb4d88598c",
+          "source": "image80.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 79,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Барсук",
+            "Кувшин"
+          ],
+          "answer": "Барсукувшин"
+        },
+        {
+          "id": "048993c2af445f84",
+          "source": "image81.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 80,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Морж",
+            "Жук"
+          ],
+          "answer": "Моржук"
+        },
+        {
+          "id": "e212a285712ea0b8",
+          "source": "image82.png",
+          "crop": {
+            "b": "26296"
+          },
+          "occurrences": [
+            {
+              "slide": 81,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 924,
+          "hints": [
+            "Ковёр",
+            "Ёрш"
+          ],
+          "answer": "Ковёрш"
+        },
+        {
+          "id": "dff87f5083fc4a48",
+          "source": "image83.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 82,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Трактор",
+            "Торт"
+          ],
+          "answer": "Тракторт"
+        },
+        {
+          "id": "246a1edd2e35677a",
+          "source": "image84.png",
+          "crop": {
+            "b": "17037"
+          },
+          "occurrences": [
+            {
+              "slide": 83,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1040,
+          "hints": [
+            "Арбуз",
+            "Зубр"
+          ],
+          "answer": "Арбузубр"
+        },
+        {
+          "id": "938770bfdc926fc7",
+          "source": "image85.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 84,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Кобра",
+            "Брауни"
+          ],
+          "answer": "Кобрауни"
+        },
+        {
+          "id": "703be9b8b5b3acad",
+          "source": "image86.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 85,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Картошка",
+            "Шкатулка"
+          ],
+          "answer": "Картошкатулка"
+        },
+        {
+          "id": "de5a110a89c9bb04",
+          "source": "image87.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 86,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ворона",
+            "Напёрсток"
+          ],
+          "answer": "Воронапёрсток"
+        },
+        {
+          "id": "e7ba8d85d471c073",
+          "source": "image88.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 87,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Ведро",
+            "Рояль"
+          ],
+          "answer": "Ведрояль"
+        },
+        {
+          "id": "62c0583461860069",
+          "source": "image17.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 16
+            },
+            {
+              "slide": 4,
+              "picture": 16
+            },
+            {
+              "slide": 5,
+              "picture": 16
+            },
+            {
+              "slide": 6,
+              "picture": 16
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Радуга",
+            "Гармошка"
+          ],
+          "answer": "Радугармошка"
+        },
+        {
+          "id": "404d4eb1276fdcf6",
+          "source": "image20.png",
+          "crop": {},
+          "occurrences": [
+            {
+              "slide": 3,
+              "picture": 19
+            }
+          ],
+          "width": 1254,
+          "height": 1254,
+          "hints": [
+            "Рука",
+            "Карандаш"
+          ],
+          "answer": "Рукарандаш"
+        }
+      ]
+    }
+  ],
+  "total_unique": 82
+}
