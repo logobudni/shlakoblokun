@@ -106,3 +106,5 @@ vm.runInContext(`const giraffe=CARDS.filter(c=>c.id==='33fa09cdf74aef74');check(
 vm.runInContext(`const horn=CARDS.find(c=>ANSWERS[c.id]==='Рогонь');check(NUMBER_FORMS[horn.id][1]==='рогни'&&NUMBER_FORMS[horn.id][2]==='рогней','horn plural forms');check(PHRASES[horn.id][4]==='рогней','horn phrase plural');`,context);
 
 vm.runInContext(`setExercise('number');for(let mode=0;mode<5;mode++){start(mode);for(let n=0;n<deck.length;n++){for(let i=1;i<6;i++)check($('noneImage'+i).src===deck[position].src,'all six disappearing images match card');if(n<deck.length-1)next()}}console.log('PASS: six characters disappear together on every card.');`,context);
+
+assert(html.includes('3-е лицо, наст. вр.')&&html.includes('Прилагательное<br><small>множественное число'),'phrase formula labels');
