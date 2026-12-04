@@ -1,6 +1,6 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const path=require('path');const root=path.resolve(__dirname,'..');const html=fs.readFileSync(path.join(root,'index.html'),'utf8');const code=fs.readFileSync(path.join(root,'game.js'),'utf8');
-const elements={};function element(){return{hidden:false,textContent:'',src:'',disabled:false,children:[],style:{setProperty(){}},classList:{add(){},remove(){},toggle(){}},setAttribute(){},focus(){},insertBefore(a,b){this.children.push(a)},append(a){this.children.push(a);this.firstChild=this.children[0]}}}
+const elements={};function element(){return{hidden:false,textContent:'',src:'',disabled:false,children:[],style:{setProperty(){}},classList:{add(){},remove(){},toggle(){}},setAttribute(){},focus(){},showModal(){this.open=true},close(){this.open=false},insertBefore(a,b){this.children.push(a)},append(a){this.children.push(a);this.firstChild=this.children[0]}}}
 const document={getElementById(id){return elements[id]??=element()},querySelector(){return element()},querySelectorAll(){return [element(),element()]},createElement(){return element()},addEventListener(){}};
 const context=vm.createContext({document,Math,Map,console});vm.runInContext(code,context);
 vm.runInContext(`
@@ -108,3 +108,5 @@ vm.runInContext(`const horn=CARDS.find(c=>ANSWERS[c.id]==='Рогонь');check(
 vm.runInContext(`setExercise('number');for(let mode=0;mode<5;mode++){start(mode);for(let n=0;n<deck.length;n++){for(let i=1;i<6;i++)check($('noneImage'+i).src===deck[position].src,'all six disappearing images match card');if(n<deck.length-1)next()}}console.log('PASS: six characters disappear together on every card.');`,context);
 
 assert(html.includes('3-е лицо, наст. вр.')&&html.includes('Прилагательное<br><small>множественное число'),'phrase formula labels');
+
+vm.runInContext(`for(const entry of EXERCISES){setExercise(entry[1]);check($('menuInstructions').open,'instructions visible before game');check($('menuInstructionsContent').innerHTML.includes(GAME_INSTRUCTIONS[entry[1]].intro),'correct category instructions');showHelp();check($('helpDialog').open&&$('helpContent').innerHTML.includes(GAME_INSTRUCTIONS[entry[1]].steps[0]),'correct dialog instructions');$('closeHelp').onclick();check(!$('helpDialog').open,'dialog closes')}check(GAME_INSTRUCTIONS.number.steps.some(s=>s.includes('множественном числе')),'plural instruction');check(GAME_INSTRUCTIONS.story.steps.some(s=>s.includes('2 или 3')),'story size instruction');console.log('PASS: instructions for all four activities; open/close help; correct button explanations.');`,context);
