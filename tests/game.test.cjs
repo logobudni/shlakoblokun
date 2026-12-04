@@ -109,4 +109,8 @@ vm.runInContext(`setExercise('number');for(let mode=0;mode<5;mode++){start(mode)
 
 assert(html.includes('3-е лицо, наст. вр.')&&html.includes('Прилагательное<br><small>множественное число'),'phrase formula labels');
 
-vm.runInContext(`for(const entry of EXERCISES){setExercise(entry[1]);check($('menuInstructions').open,'instructions visible before game');check($('menuInstructionsContent').innerHTML.includes(GAME_INSTRUCTIONS[entry[1]].intro),'correct category instructions');showHelp();check($('helpDialog').open&&$('helpContent').innerHTML.includes(GAME_INSTRUCTIONS[entry[1]].steps[0]),'correct dialog instructions');$('closeHelp').onclick();check(!$('helpDialog').open,'dialog closes')}check(GAME_INSTRUCTIONS.number.steps.some(s=>s.includes('множественном числе')),'plural instruction');check(GAME_INSTRUCTIONS.story.steps.some(s=>s.includes('2 или 3')),'story size instruction');console.log('PASS: instructions for all four activities; open/close help; correct button explanations.');`,context);
+vm.runInContext(`for(const entry of EXERCISES){setExercise(entry[1]);check(!$('helpDialog').open,'instructions initially closed');showHelp();check($('helpDialog').open&&$('helpContent').innerHTML.includes(GAME_INSTRUCTIONS[entry[1]].steps[0]),'correct dialog instructions');$('closeHelp').onclick();check(!$('helpDialog').open,'dialog closes')}check(GAME_INSTRUCTIONS.number.steps.some(s=>s.includes('множественном числе')),'plural instruction');check(GAME_INSTRUCTIONS.story.steps.some(s=>s.includes('2 или 3')),'story size instruction');console.log('PASS: instructions for all four activities; open/close help; correct button explanations.');`,context);
+
+assert(!html.includes('id="menuInstructions"'),'no expanded inline instructions');assert(html.includes('class="menu-help"'),'menu help button');
+
+assert(html.includes('alt="Логобудни"')&&fs.existsSync(path.join(root,'assets/logobudni-logo.png')),'brand logo asset');
