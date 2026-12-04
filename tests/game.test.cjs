@@ -6,7 +6,7 @@ const context=vm.createContext({document,Math,Map,console});vm.runInContext(code
 vm.runInContext(`
 function check(value,msg){if(!value)throw Error(msg)}
 check(MODES[3].title==='Стечения и 2 Р в слове','section title');
-check(CARDS.filter(c=>c.group===1).length===18,'middle count');
+check(CARDS.filter(c=>c.group===1).length===17,'middle count');
 for(let mode=0;mode<5;mode++){
  start(mode);check(position===0,'start');check($('prev').disabled,'disabled back');const n=deck.length;const ids=deck.map(c=>c.id);check(new Set(ids).size===n,'duplicates');
  next();previous();check(position===0,'back');
@@ -100,3 +100,5 @@ setExercise('story');setStorySize(3);start(4);for(let i=0;i<3;i++)check($('story
 setExercise('guess');start(3);const carrot=CARDS.find(c=>ANSWERS[c.id]==='Морковкаток');check(HINTS[carrot.id][0]==='Морковка','carrot hint');check($('characterNamePanel').hidden,'guess unchanged');
 console.log('PASS: independent name reminders, resets, two/three-picture stories, phrase answer stays hidden, carrot hint.');
 `,context);
+
+vm.runInContext(`const giraffe=CARDS.filter(c=>c.id==='33fa09cdf74aef74');check(giraffe.length===1&&giraffe[0].group===3,'giraffe only in clusters');check(CARDS.filter(c=>c.group===3).length===32,'cluster count');check(unique(CARDS).length===82,'unique total unchanged');`,context);

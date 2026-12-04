@@ -889,26 +889,6 @@
           "answer": "Помидоробот"
         },
         {
-          "id": "33fa09cdf74aef74",
-          "source": "image30.png",
-          "crop": {
-            "b": "15926"
-          },
-          "occurrences": [
-            {
-              "slide": 29,
-              "picture": 1
-            }
-          ],
-          "width": 1254,
-          "height": 1054,
-          "hints": [
-            "Жираф",
-            "Фара"
-          ],
-          "answer": "Жирафара"
-        },
-        {
           "id": "e052ddeefdcec966",
           "source": "image31.png",
           "crop": {
@@ -1801,7 +1781,8 @@
             "Собака",
             "Кассир"
           ],
-          "answer": "Собакассир"
+          "answer": "Собакассир",
+          "replacementImage": "assets/1de31612952039cb569d.png"
         },
         {
           "id": "51f0412103bb2a82",
@@ -2407,6 +2388,26 @@
             "Карандаш"
           ],
           "answer": "Рукарандаш"
+        },
+        {
+          "id": "33fa09cdf74aef74",
+          "source": "image30.png",
+          "crop": {
+            "b": "15926"
+          },
+          "occurrences": [
+            {
+              "slide": 29,
+              "picture": 1
+            }
+          ],
+          "width": 1254,
+          "height": 1054,
+          "hints": [
+            "Жираф",
+            "Фара"
+          ],
+          "answer": "Жирафара"
         }
       ]
     }
